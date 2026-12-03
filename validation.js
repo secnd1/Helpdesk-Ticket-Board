@@ -36,6 +36,7 @@ function validateTicket(name, email, category, priority) {
     };
 }
 
+
 console.log(
     validateTicket(
         "Aobakwe Dladla",
